@@ -1,0 +1,4 @@
+C:\Users\86178\Documents\MCUXpressoIDE_25.6.136\workspace\Group_Project\drivers/fsl_lpuart.h:808:23:LPUART_ReadByte	16	static
+../source/header_file_implementation/uart_driver.c:5:6:Send_To_ESP32	16	static
+../source/header_file_implementation/uart_driver.c:11:5:Receive_From_ESP32	40	static
+../source/header_file_implementation/uart_driver.c:31:6:Parse_GPT_Response	16	static

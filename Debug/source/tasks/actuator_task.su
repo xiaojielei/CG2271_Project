@@ -1,0 +1,2 @@
+C:\Users\86178\Documents\MCUXpressoIDE_25.6.136\workspace\Group_Project\drivers/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+../source/tasks/actuator_task.c:11:6:Actuator_Task	32	static

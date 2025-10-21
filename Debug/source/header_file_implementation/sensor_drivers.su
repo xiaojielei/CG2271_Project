@@ -1,0 +1,4 @@
+../source/header_file_implementation/sensor_drivers.c:5:10:Read_Light_Sensor	8	static
+../source/header_file_implementation/sensor_drivers.c:10:6:Read_DHT11_From_ESP32	16	static
+../source/header_file_implementation/sensor_drivers.c:16:10:Get_Ultrasonic_Distance	8	static
+../source/header_file_implementation/sensor_drivers.c:21:6:Calculate_Distance	8	static

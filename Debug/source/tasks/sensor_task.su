@@ -1,0 +1,2 @@
+../source/tasks/sensor_task.c:14:6:Sensor_Task	48	static
+../source/tasks/sensor_task.c:43:6:Ultrasonic_ISR	16	static
